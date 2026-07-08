@@ -1,0 +1,10 @@
+# Sensitive connection files
+db_connect.py
+
+# Python environment and cache files (Best practice)
+__pycache__/
+*.pyc
+.env
+.venv/
+.idea/
+.vscode/
