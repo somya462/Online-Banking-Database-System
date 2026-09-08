@@ -31,7 +31,7 @@ ADD CONSTRAINT chk_amount_positive CHECK (Amount > 0);
 
 INSERT INTO Customers (FullName, Email) VALUES ('Ajay Kumar', 'ajay3201@gmail.com');
 INSERT INTO Accounts (CustomerID, AccountType, Balance) VALUES (1, 'Savings', 1000.00);
-INSERT INTO Transactions (AccountID, Amount, TransactionType) VALUES (1, 500.00, 'Deposit');
+INSERT INTO Transactions (AccountID, Amount, TransactionType) VALUES (1, 1000.00, 'Deposit');
 
 SELECT * FROM Accounts;
 
